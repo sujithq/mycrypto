@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:52:33.230Z",
+  "generatedAt": "2026-12-20T19:35:05.667Z",
   "reports": {
     "gems-eur-2026-08-24": {
       "profile": {
@@ -7,24 +7,24 @@
         "name": "Crypto Gems EUR - 2026-08-24",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-08-24",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -38.23% over a 366-day trailing window (119 closes).",
-      "portfolioChangePct": -38.2325,
+      "summary": "The portfolio moved -38.05% over a 366-day trailing window (119 closes).",
+      "portfolioChangePct": -38.0512,
       "bestPerformer": {
         "symbol": "STX",
-        "changePct": -9.406
+        "changePct": -9.271
       },
       "worstPerformer": {
         "symbol": "PENGU",
-        "changePct": -61.7871
+        "changePct": -61.2311
       },
       "leadingPerformers": [
         {
           "symbol": "STX",
-          "changePct": -9.406
+          "changePct": -9.271
         },
         {
           "symbol": "BONK",
@@ -32,26 +32,26 @@
         },
         {
           "symbol": "BTC",
-          "changePct": -35.9335
+          "changePct": -35.4848
         }
       ],
       "laggingPerformers": [
         {
           "symbol": "PENGU",
-          "changePct": -61.7871
+          "changePct": -61.2311
         },
         {
           "symbol": "CHZ",
-          "changePct": -50.6166
+          "changePct": -50.3653
         },
         {
           "symbol": "AVNT",
-          "changePct": -42.9272
+          "changePct": -42.981
         }
       ],
       "observations": [
-        "STX led the portfolio at -9.41%.",
-        "PENGU was weakest at -61.79%.",
+        "STX led the portfolio at -9.27%.",
+        "PENGU was weakest at -61.23%.",
         "This early report uses 119 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
@@ -62,51 +62,51 @@
         "name": "Crypto Gems EUR - 2026-08-25",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-08-25",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -37.65% over a 366-day trailing window (118 closes).",
-      "portfolioChangePct": -37.6549,
+      "summary": "The portfolio moved -37.62% over a 366-day trailing window (118 closes).",
+      "portfolioChangePct": -37.6196,
       "bestPerformer": {
         "symbol": "STX",
-        "changePct": -18.1379
+        "changePct": -18.0159
       },
       "worstPerformer": {
         "symbol": "PENGU",
-        "changePct": -62.2426
+        "changePct": -61.6933
       },
       "leadingPerformers": [
         {
           "symbol": "STX",
-          "changePct": -18.1379
+          "changePct": -18.0159
         },
         {
           "symbol": "BONK",
           "changePct": -27.027
         },
         {
-          "symbol": "OP",
-          "changePct": -33.2848
+          "symbol": "FLOKI",
+          "changePct": -33.5857
         }
       ],
       "laggingPerformers": [
         {
           "symbol": "PENGU",
-          "changePct": -62.2426
+          "changePct": -61.6933
         },
         {
           "symbol": "CHZ",
-          "changePct": -48.3064
+          "changePct": -48.0434
         },
         {
           "symbol": "AVNT",
-          "changePct": -43.2257
+          "changePct": -43.2792
         }
       ],
       "observations": [
-        "STX led the portfolio at -18.14%.",
-        "PENGU was weakest at -62.24%.",
+        "STX led the portfolio at -18.02%.",
+        "PENGU was weakest at -61.69%.",
         "This early report uses 118 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
@@ -117,24 +117,24 @@
         "name": "Crypto Gems EUR - 2026-08-26",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-08-26",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -38.13% over a 366-day trailing window (117 closes).",
-      "portfolioChangePct": -38.1336,
+      "summary": "The portfolio moved -38.11% over a 366-day trailing window (117 closes).",
+      "portfolioChangePct": -38.1053,
       "bestPerformer": {
         "symbol": "STX",
-        "changePct": -20.0998
+        "changePct": -19.9807
       },
       "worstPerformer": {
         "symbol": "PENGU",
-        "changePct": -60.8763
+        "changePct": -60.3071
       },
       "leadingPerformers": [
         {
           "symbol": "STX",
-          "changePct": -20.0998
+          "changePct": -19.9807
         },
         {
           "symbol": "BONK",
@@ -142,26 +142,26 @@
         },
         {
           "symbol": "OP",
-          "changePct": -31.8738
+          "changePct": -32.5304
         }
       ],
       "laggingPerformers": [
         {
           "symbol": "PENGU",
-          "changePct": -60.8763
+          "changePct": -60.3071
         },
         {
           "symbol": "CHZ",
-          "changePct": -48.4852
+          "changePct": -48.2231
         },
         {
           "symbol": "AVNT",
-          "changePct": -45.5718
+          "changePct": -45.6231
         }
       ],
       "observations": [
-        "STX led the portfolio at -20.10%.",
-        "PENGU was weakest at -60.88%.",
+        "STX led the portfolio at -19.98%.",
+        "PENGU was weakest at -60.31%.",
         "This early report uses 117 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
@@ -172,51 +172,51 @@
         "name": "Learn - 2026-08-18",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-08-18",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -23.71% over a 366-day trailing window (125 closes).",
-      "portfolioChangePct": -23.7146,
+      "summary": "The portfolio moved -22.68% over a 366-day trailing window (125 closes).",
+      "portfolioChangePct": -22.6828,
       "bestPerformer": {
         "symbol": "VET",
-        "changePct": 8.5209
+        "changePct": 12.1865
       },
       "worstPerformer": {
-        "symbol": "MON",
-        "changePct": -58.4923
+        "symbol": "ZKJ",
+        "changePct": -58.8313
       },
       "leadingPerformers": [
         {
           "symbol": "VET",
-          "changePct": 8.5209
+          "changePct": 12.1865
         },
         {
           "symbol": "MEW",
-          "changePct": -9.3304
+          "changePct": -8.9087
         },
         {
           "symbol": "FLR",
-          "changePct": -23.983
+          "changePct": -23.9554
         }
       ],
       "laggingPerformers": [
         {
-          "symbol": "MON",
-          "changePct": -58.4923
+          "symbol": "ZKJ",
+          "changePct": -58.8313
         },
         {
-          "symbol": "ZKJ",
-          "changePct": -58.0595
+          "symbol": "MON",
+          "changePct": -58.7978
         },
         {
           "symbol": "FLR",
-          "changePct": -23.983
+          "changePct": -23.9554
         }
       ],
       "observations": [
-        "VET led the portfolio at +8.52%.",
-        "MON was weakest at -58.49%.",
+        "VET led the portfolio at +12.19%.",
+        "ZKJ was weakest at -58.83%.",
         "This early report uses 125 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
@@ -227,51 +227,51 @@
         "name": "Real - 2026-08-26",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-10-02",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -43.78% over a 366-day trailing window (80 closes).",
-      "portfolioChangePct": -43.7775,
+      "summary": "The portfolio moved -43.91% over a 366-day trailing window (80 closes).",
+      "portfolioChangePct": -43.9081,
       "bestPerformer": {
         "symbol": "PEPE",
-        "changePct": 3.2258
+        "changePct": 2.4194
       },
       "worstPerformer": {
         "symbol": "MON",
-        "changePct": -72.7306
+        "changePct": -72.9313
       },
       "leadingPerformers": [
         {
           "symbol": "PEPE",
-          "changePct": 3.2258
+          "changePct": 2.4194
         },
         {
           "symbol": "FLOKI",
-          "changePct": -37.7152
+          "changePct": -37.3793
         },
         {
           "symbol": "FLR",
-          "changePct": -38.5259
+          "changePct": -38.5035
         }
       ],
       "laggingPerformers": [
         {
           "symbol": "MON",
-          "changePct": -72.7306
+          "changePct": -72.9313
         },
         {
           "symbol": "PENGU",
-          "changePct": -60.1623
+          "changePct": -59.5827
         },
         {
           "symbol": "CHZ",
-          "changePct": -57.0397
+          "changePct": -56.8211
         }
       ],
       "observations": [
-        "PEPE led the portfolio at +3.23%.",
-        "MON was weakest at -72.73%.",
+        "PEPE led the portfolio at +2.42%.",
+        "MON was weakest at -72.93%.",
         "This early report uses 80 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
@@ -282,24 +282,24 @@
         "name": "Top 10 Crypto Lottery - 2026-08-13",
         "type": "real"
       },
-      "generatedAt": "2026-12-20T12:52:33.230Z",
+      "generatedAt": "2026-12-20T19:35:05.667Z",
       "periodStart": "2026-08-13",
       "periodEnd": "2026-12-20",
       "status": "Risk-off",
-      "summary": "The portfolio moved -14.56% over a 366-day trailing window (130 closes).",
-      "portfolioChangePct": -14.5589,
+      "summary": "The portfolio moved -14.79% over a 366-day trailing window (130 closes).",
+      "portfolioChangePct": -14.7884,
       "bestPerformer": {
         "symbol": "PEPE",
-        "changePct": 65.5113
+        "changePct": 64.2182
       },
       "worstPerformer": {
         "symbol": "PENGU",
-        "changePct": -42.1552
+        "changePct": -41.3137
       },
       "leadingPerformers": [
         {
           "symbol": "PEPE",
-          "changePct": 65.5113
+          "changePct": 64.2182
         },
         {
           "symbol": "BONK",
@@ -307,26 +307,26 @@
         },
         {
           "symbol": "WIF",
-          "changePct": -7.7858
+          "changePct": -7.0671
         }
       ],
       "laggingPerformers": [
         {
           "symbol": "PENGU",
-          "changePct": -42.1552
+          "changePct": -41.3137
         },
         {
           "symbol": "MOG",
-          "changePct": -38.1246
+          "changePct": -40.3636
         },
         {
           "symbol": "POPCAT",
-          "changePct": -35.7757
+          "changePct": -35.5023
         }
       ],
       "observations": [
-        "PEPE led the portfolio at +65.51%.",
-        "PENGU was weakest at -42.16%.",
+        "PEPE led the portfolio at +64.22%.",
+        "PENGU was weakest at -41.31%.",
         "This early report uses 130 closes; the target 366-day window has 367.",
         "Momentum is descriptive, not predictive; review concentration and downside before acting."
       ]
